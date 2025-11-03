@@ -1,0 +1,22 @@
+<main>
+  <h1>About Editkaro</h1>
+  <p>Mission, vision, short story...</p>
+
+  <h2>Our Team</h2>
+  <div id="team" class="team-grid"></div>
+</main>
+<script>
+  const team = [
+    {name: 'Rhea Kapoor', role: 'Founder & Editor', img: 'https://i.pravatar.cc/200?img=10'},
+    {name: 'Aman Verma', role: 'Motion Designer', img: 'https://i.pravatar.cc/200?img=12'},
+    {name: 'Priya Singh', role: 'Social Media Manager', img: 'https://i.pravatar.cc/200?img=15'},
+    {name: 'Karan Patel', role: 'Colorist', img: 'https://i.pravatar.cc/200?img=20'}
+  ];
+  const teamDiv = document.getElementById('team');
+  team.forEach(t => {
+    const el = document.createElement('div');
+    el.className = 'member';
+    el.innerHTML = `<img src="${t.img}" alt="${t.name}"><h3>${t.name}</h3><p>${t.role}</p>`;
+    teamDiv.appendChild(el);
+  });
+</script>

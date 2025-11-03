@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contact — Editkaro</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Contact Us</h1>
+    <form id="contact-form">
+      <input name="name" id="name" placeholder="Your name" required>
+      <input name="email" id="email" type="email" placeholder="Email" required>
+      <input name="phone" id="phone" placeholder="Phone">
+      <textarea name="message" id="message" placeholder="Tell us about your project" required></textarea>
+      <button type="submit">Send</button>
+      <div id="contact-msg" aria-live="polite"></div>
+    </form>
+  </main>
+  <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/YOUR_APPS_SCRIPT_ID/exec';
+  </script>
+  <script src="assets/js/contact-form.js"></script>
+</body>
+</html>

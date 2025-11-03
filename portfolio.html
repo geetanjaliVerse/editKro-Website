@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Portfolio — Editkaro</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Portfolio</h1>
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="Short Form">Short Form</button>
+      <button data-filter="Long Form">Long Form</button>
+      <button data-filter="Gaming">Gaming Videos</button>
+      <button data-filter="Football">Football Edits</button>
+      <button data-filter="eCommerce">eCommerce Ads</button>
+      <button data-filter="Documentary">Documentary</button>
+      <button data-filter="ColorGrade">Color Grading</button>
+      <button data-filter="Anime">Anime</button>
+      <button data-filter="Ads">Ads</button>
+    </div>
+
+    <div id="gallery" class="grid">
+      <!-- Fill with cards; example below -->
+      <article class="card" data-category="Short Form">
+        <div class="thumb" data-src="https://www.youtube.com/embed/VIDEO_ID">
+          <img src="assets/images/thumb1.jpg" alt="Short form sample">
+        </div>
+        <h3>Short Form — Trend Edit</h3>
+        <button class="open">Play</button>
+      </article>
+
+      <!-- add more cards -->
+    </div>
+
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button id="close">Close</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/portfolio.js"></script>
+</body>
+</html>
